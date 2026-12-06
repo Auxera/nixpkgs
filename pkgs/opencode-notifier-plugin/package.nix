@@ -9,13 +9,13 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "opencode-notifier-plugin";
-  version = "1.0.0";
+  version = "1.3.3";
 
   src = fetchFromGitHub {
     owner = "mohak34";
     repo = "opencode-notifier";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-rxFAZKNCHhU7sSoRqisb6SbNzBUIlI0o0014CcVtNHE=";
+    hash = "sha256-9P4m6wL2huqo94B3sR58VtT0zoG3KMai19OZrW+QdDo=";
   };
 
   nativeBuildInputs = [
