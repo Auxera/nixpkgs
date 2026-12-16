@@ -16,13 +16,13 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "opencode";
-  version = "2.4.6";
+  version = "2.5.1";
 
   src = fetchFromGitHub {
     owner = "anomalyco";
     repo = "opencode";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-u/JtO1RytUbGYOaUImBDfVro8cAyxd5Crcr5tAmgxk0=";
+    hash = "sha256-X+eH+8sXI22E69d5zDWLtISmPag/T/32Q8qt7euEM2c=";
   };
 
   # Mirrors upstream nix/node_modules.nix (same bun filters/flags and
@@ -96,7 +96,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
       outputHashMode = "recursive";
       outputHash =
         if stdenvNoCC.hostPlatform.system == "x86_64-linux"
-        then "sha256-a/ywqCM2zDe9l/otOtD+sap5uxYa3DjOotpPiZeEXp4="
+        then "sha256-DnYqeOBQPbAoC2X6xAHTzvKLSrX3ns3y6Asi9fpJAu8="
         else if stdenvNoCC.hostPlatform.system == "aarch64-darwin"
         then "sha256-yyD2+XAtMEsL2s47X7YX9/z+C6FH93w+yCY/xDRK6yc="
         else throw "unsupported system ${stdenvNoCC.hostPlatform.system} (see upstream nix/hashes.json)";
